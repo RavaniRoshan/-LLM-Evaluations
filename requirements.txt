@@ -1,0 +1,22 @@
+# Core dependencies
+numpy>=1.21.0
+pandas>=1.3.0
+scikit-learn>=1.0.0
+scipy>=1.7.0
+
+# NLP and evaluation metrics
+nltk>=3.6.0
+rouge-score>=0.1.2
+sentence-transformers>=2.2.0
+torch>=1.9.0
+transformers>=4.12.0
+nlg-eval>=2.3  # For METEOR metric
+bleurt @ https://github.com/google-research/bleurt/archive/refs/heads/master.zip  # For BLEURT metric
+
+# Development tools
+pytest>=7.0.0
+pytest-cov>=3.0.0
+black>=22.0.0
+isort>=5.10.0
+flake8>=4.0.0
+mypy>=0.910
